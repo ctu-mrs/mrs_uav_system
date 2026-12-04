@@ -54,6 +54,10 @@
   <!-- <exec_depend>libcamera_ros_driver</exec_depend> -->
   <exec_depend>odin_ros_driver</exec_depend>
 
+  <!-- rqt tools (rqt_reconfigure, rqt_image_view, rqt_plot, rqt_console, rqt_graph, ...) -->
+  <exec_depend>rqt_common_plugins</exec_depend>
+  <exec_depend>rqt_tf_tree</exec_depend>
+
   <!-- needed when compiling Eigen together with PCL -->
   <depend>libomp-dev</depend>
 
